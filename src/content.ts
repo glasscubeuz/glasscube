@@ -84,6 +84,7 @@ export const EXPERIENCE: {
       "USDC",
     ],
     start: "2026-07",
+    end: "2026-11",
   },
   {
     company: "TARMOQDA",
