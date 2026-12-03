@@ -132,7 +132,7 @@ export const EXPERIENCE: {
       },
     ],
     stack: ["TypeScript", "Electron", "Memcached", "Express", "React"],
-    start: "2025-03",
+    start: "2025-02",
     end: "2025-11",
   },
 ];
